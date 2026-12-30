@@ -41,6 +41,7 @@ This repository contains my LeetCode solutions.
 | [0012-integer-to-roman](https://github.com/mukul30993-web/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/mukul30993-web/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/mukul30993-web/LeetCode/tree/master/0029-divide-two-integers) |
+| [0066-plus-one](https://github.com/mukul30993-web/LeetCode/tree/master/0066-plus-one) |
 ## Array
 |  |
 | ------- |
@@ -52,6 +53,7 @@ This repository contains my LeetCode solutions.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/mukul30993-web/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mukul30993-web/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mukul30993-web/LeetCode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/mukul30993-web/LeetCode/tree/master/0066-plus-one) |
 ## Greedy
 |  |
 | ------- |
